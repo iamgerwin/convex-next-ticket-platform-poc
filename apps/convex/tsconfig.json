@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "lib": ["ES2021"],
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "composite": true,
+    "allowJs": true,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./convex/*"],
+      "@ticket-platform/types": ["../../packages/types"]
+    }
+  },
+  "include": ["convex/**/*"],
+  "exclude": ["node_modules", "_generated"],
+  "references": [
+    { "path": "../../packages/types" }
+  ]
+}

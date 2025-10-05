@@ -1,0 +1,9 @@
+{
+  "functions": "convex/",
+  "authInfo": [
+    {
+      "domain": "https://localhost:3000",
+      "applicationID": "convex"
+    }
+  ]
+}
