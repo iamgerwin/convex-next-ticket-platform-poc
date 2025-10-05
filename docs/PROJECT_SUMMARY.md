@@ -86,7 +86,7 @@ This document provides a high-level overview of what has been implemented in thi
 - ✅ INSTALLATION.md - Detailed setup guide
 - ✅ TESTING.md - Test strategy and examples
 - ✅ docs/diagrams.md - Mermaid diagrams (ERD, sequences, state machines)
-- ✅ docs/DEPLOYMENT.md - Production deployment guide
+- ✅ DEPLOYMENT.md - Production deployment guide
 - ✅ docs/PROJECT_SUMMARY.md - This file
 
 ### 6. Development Tooling

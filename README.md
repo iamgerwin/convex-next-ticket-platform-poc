@@ -241,7 +241,7 @@ cd apps/convex
 convex deploy --prod
 ```
 
-See [INSTALLATION.md#deployment](./INSTALLATION.md#deployment) for full deployment guide.
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for comprehensive deployment guide with CI/CD setup.
 
 ## 🛠️ Development
 

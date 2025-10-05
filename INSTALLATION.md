@@ -238,7 +238,7 @@ convex deploy
 
 ## Deployment
 
-See the main [README.md](./README.md) for deployment instructions to Vercel (frontend) and Convex Cloud (backend).
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed deployment instructions to Vercel (frontend) and Convex Cloud (backend).
 
 ## Next Steps
 
